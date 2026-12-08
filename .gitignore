@@ -1,0 +1,8 @@
+build/
+*.hex
+*.elf
+*.bin
+*.ino.d
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+Designator,Component,Package,LCSC Part,Quantity,Notes
+U1,ESP32-WROOM-32 DevKit,30-Pin Module,C2837372,1,Main controller (I2C + UART2)
+SEN1,MPU-6050 GY-521 6-Axis IMU,Module,C24112,1,I2C 0x68 accelerometer + gyroscope
+SEN2,YDLIDAR T-mini Plus TOF LiDAR,4-Pin Header,C964645,1,230400 baud UART2 distance scanner
+R1,4.7 kOhm 1% 1/4W Pull-up Resistor,Axial / 0805,C23162,2,Optional I2C SDA/SCL pull-ups if module lacks them
+C1,470uF 10V Electrolytic Capacitor,Radial,C176511,1,Decoupling across LiDAR 5V motor rail
