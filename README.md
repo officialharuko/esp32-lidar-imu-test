@@ -2,6 +2,13 @@
 
 Bench-test firmware, **EasyEDA Standard Edition schematic**, SVG preview, and LCSC BOM for verifying a **YDLIDAR T-mini Plus (UART2 @ 230,400 baud)** alongside an **MPU-6050 6-axis IMU (I2C @ `0x68`)** on an ESP32.
 
+## Schematic Preview & Explanation
+
+![ESP32 LiDAR & MPU-6050 EasyEDA Schematic](./schematics/lidar_imu_schematic.svg)
+
+- **UART2 Cross-Wiring**: Connects `YDLIDAR TX` -> `GPIO 16 (RX2)` and `YDLIDAR RX` -> `GPIO 17 (TX2)` at `230,400` baud with a `470uF` decoupling capacitor (`C1`) across the 5V motor rail.
+- **I2C IMU Bus (`0x68`)**: Connects `MPU-6050` (`SDA`/`SCL`) to `GPIO 21`/`22` at `3.3V` with optional `4.7kΩ` pull-ups (`R1`, `R2`).
+
 ## Included Firmware
 
 - **`firmware/i2c_scanner/i2c_scanner.ino`**: Scans `GPIO 21` (SDA) and `GPIO 22` (SCL) to confirm `0x68` (MPU-6050) responds on the I2C bus.
